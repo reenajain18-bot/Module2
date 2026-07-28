@@ -1,0 +1,53 @@
+body {
+  background-color: lightgreen;
+  background-image: linear-gradient(to bottom, lightgreen, forestgreen);
+  background-repeat: no-repeat;
+  background-position: top center;
+  font-family: Arial, sans-serif;
+}
+
+.page-header {
+  background-image: linear-gradient(to right, seagreen, limegreen);
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.fact-card {
+  background-color: darkgreen;
+  border-radius: 12px;
+  color: white;
+  padding: 15px;
+  width: 320px;
+  margin: 30px auto;
+}
+
+.fact-card h2 {
+  color: lightyellow;
+}
+
+.leaf {
+  width: 60px;
+  height: 60px;
+  background-color: green;
+  border-radius: 0 50% 0 50%;
+  margin: 20px auto;
+  transform: rotate(45deg);
+  animation: sway 2s infinite alternate;
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(35deg);
+  }
+  to {
+    transform: rotate(55deg);
+  }
+}
+
+.footer-text {
+  text-align: center;
+  color: darkgreen;
+  font-weight: bold;
+}

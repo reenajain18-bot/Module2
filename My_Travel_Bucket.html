@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Travel Bucket List</title>
+
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      background: #e3f2fd;
+      padding: 30px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #1565c0;
+    }
+
+    /* Sibling Selector - styles the paragraph right after h1 */
+    h1 + p {
+      background: #bbdefb;
+      padding: 10px 20px;
+      border-radius: 8px;
+      color: #0d47a1;
+      display: inline-block;
+    }
+
+    ul {
+      padding: 0;
+      margin-top: 20px;
+    }
+
+    /* Child Selector - styles only direct li children of ul */
+    ul > li {
+      list-style: none;
+      font-size: 18px;
+      font-weight: bold;
+      color: #004d40;
+      padding: 10px 20px;
+      margin: 6px auto;
+      width: 280px;
+      background: #e0f7fa;
+      border-radius: 8px;
+    }
+
+    /* nth-child - highlights the 3rd destination */
+    ul li:nth-child(3) {
+      background: #80deea;
+      color: #006064;
+    }
+
+    .info {
+      color: #444;
+      margin-top: 20px;
+      font-size: 15px;
+      max-width: 450px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* first-letter - makes the first letter bigger */
+    .info::first-letter {
+      font-size: 220%;
+      color: #1565c0;
+      font-weight: bold;
+    }
+
+    .buttons {
+      margin-top: 25px;
+    }
+
+    /* Hover Effect */
+    a {
+      color: #1565c0;
+      text-decoration: none;
+      font-size: 15px;
+      margin: 0 12px;
+      padding: 8px 18px;
+      border: 2px solid #1565c0;
+      border-radius: 8px;
+    }
+
+    a:hover {
+      background: #1565c0;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>My Travel Bucket List</h1>
+  <p>Explore amazing places around the world!</p>
+
+  <ul>
+    <li>Paris</li>
+    <li>Tokyo</li>
+    <li>Switzerland – Dream Destination!</li>
+    <li>Dubai</li>
+    <li>Bali</li>
+  </ul>
+
+  <p class="info">
+    Travelling helps us discover new cultures, enjoy beautiful places,
+    and create unforgettable memories with family and friends.
+  </p>
+
+  <div class="buttons">
+    <a href="#">Plan Trip</a>
+    <a href="#">View Places</a>
+  </div>
+
+</body>
+</html>

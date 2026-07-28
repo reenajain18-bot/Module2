@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Book Collection</title>
+
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      background-color: lavender;
+      padding: 65px 30px 30px 30px;
+      min-height: 1800px;
+    }
+
+    h1, h2 {
+      color: darkslateblue;
+    }
+
+    /* Fixed Position */
+    .header-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background-color: darkslateblue;
+      color: white;
+      padding: 14px 20px;
+    }
+
+    /* Static Position */
+    .book-item {
+      background-color: white;
+      border: 2px solid darkslateblue;
+      padding: 10px 20px;
+      margin: 5px 0;
+    }
+
+    /* Relative Position */
+    .highlight-note {
+      position: relative;
+      left: 35px;
+      background-color: lightpink;
+      padding: 10px 20px;
+    }
+
+    /* Relative Parent */
+    .book-card {
+      position: relative;
+      background-color: white;
+      border: 3px solid darkslateblue;
+      padding: 15px 25px;
+    }
+
+    /* Absolute Position */
+    .label {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background-color: darkgreen;
+      color: white;
+      padding: 4px 8px;
+    }
+
+    /* Sticky Position */
+    .category {
+      position: sticky;
+      top: 55px;
+      background-color: darkslateblue;
+      color: white;
+      padding: 10px 20px;
+      margin: 15px 0 8px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="header-bar">My Book Collection</div>
+
+  <h1>Welcome to My Library!</h1>
+
+  <h2>Static Position</h2>
+  <div class="book-item">Book: The Jungle Book</div>
+  <div class="book-item">Author: Rudyard Kipling</div>
+
+  <h2>Relative Position</h2>
+  <p>This note is shifted slightly to the right.</p>
+  <div class="highlight-note">📚 Book of the Week!</div>
+
+  <h2>Absolute Position</h2>
+  <p>The label stays at the top-right corner of the book card.</p>
+
+  <div class="book-card">
+    <p>Harry Potter and the Philosopher's Stone</p>
+    <div class="label">Best Seller</div>
+  </div>
+
+  <h2>Sticky Position</h2>
+  <p>Scroll down to see the category heading stay at the top.</p>
+
+  <div class="category">Popular Books</div>
+
+  <div class="book-item">The Alchemist</div>
+  <div class="book-item">The Secret Garden</div>
+  <div class="book-item">Charlotte's Web</div>
+  <div class="book-item">Treasure Island</div>
+  <div class="book-item">The Little Prince</div>
+  <div class="book-item">Matilda</div>
+  <div class="book-item">Black Beauty</div>
+  <div class="book-item">The Hobbit</div>
+
+</body>
+</html>
